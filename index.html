@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+  </head>
+  <body>
+    <header>
+      <h1>Better Truck Order</h1>
+      <h3>(Marco's Pizza Edition)</h3>
+    </header>
+    <aside>
+      <h4 style="text-decoration: underline">Table of Contents</h4>
+      <a href="#meats">Meats</a>
+      <a href="#cheese">Cheese</a>
+      <a href="#sauces">Sauces</a>
+      <a href="#dough">Dough</a>
+      <a href="#veggies/fruits">Veggies/Fruits</a>
+      <a href="#paper">Paper</a>
+      <a href="#janitorial">Janitorial</a>
+    </aside>
+    <div class="totals">
+      <h4>Total Items: <span id="total-items">0</span></h4>
+      <h4>Total Price: $<span id="total-value">0.00</span></h4>
+      <button id="save-totals">Save Totals</button>
+    </div>
+    <div
+      id="container"
+      style="
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      "
+    ></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
