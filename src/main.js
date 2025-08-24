@@ -1,4 +1,3 @@
-import { data } from "../public/data.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   const container = document.getElementById("container");
